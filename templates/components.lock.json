@@ -1,0 +1,14 @@
+{
+  "$schemaVersion": 1,
+  "components": [
+    {
+      "name": "button",
+      "path": "<UI_DIR>/button.tsx",
+      "source": "shadcn-cli",
+      "primitive": "base-ui",
+      "replacesLegacy": null,
+      "customized": false,
+      "notes": "Starter template entry — replace with your project's actual UI primitives."
+    }
+  ]
+}

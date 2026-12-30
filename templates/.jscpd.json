@@ -1,0 +1,25 @@
+{
+  "threshold": 2,
+  "minLines": 8,
+  "minTokens": 70,
+  "format": ["typescript", "tsx"],
+  "reporters": ["console"],
+  "path": ["src"],
+  "ignore": [
+    "agent-guard/**",
+    "**/node_modules/**",
+    "**/dist/**",
+    "**/coverage/**",
+    "src/components/ui/**",
+    "src/test/**",
+    "**/tests/**",
+    "**/mocks/**",
+    "**/*.test.ts",
+    "**/*.test.tsx",
+    "**/*.spec.ts",
+    "**/*.spec.tsx",
+    "**/*.json",
+    "docs/**",
+    "tests/e2e/**"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "ignore": [
+    "agent-guard/**",
+    "src/components/ui/**",
+    "src/test/**",
+    "**/tests/**",
+    "**/mocks/**",
+    "**/*.spec.{ts,tsx}",
+    "tests/e2e/**"
+  ],
+  "ignoreDependencies": ["shadcn"]
+}
